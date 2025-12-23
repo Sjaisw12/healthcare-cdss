@@ -7,6 +7,9 @@ Overview
 This project implements a Clinical Decision Support System (CDSS) for predicting heart disease risk based on patient clinical data.
 It combines a machine learning model with an explainable inference layer and a simple React-based frontend for real-time interaction.
 
+<img width="600" height="545" alt="image" src="https://github.com/user-attachments/assets/8633fe0e-ef48-492d-a62d-da968c26a0c2" />
+
+
 The system is designed to demonstrate:
 
 End-to-end ML deployment
